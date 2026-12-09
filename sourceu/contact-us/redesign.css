@@ -114,7 +114,7 @@
   box-shadow: 0 0 18px #d9ff6426;
 }
 
-.contact-redesign .contact-quick { width: min(100%, 590px); margin-inline: auto; }
+.contact-redesign .contact-quick { width: min(100%, 590px); margin-inline: 0 auto; padding-block-start: 60px; }
 .contact-redesign .contact-quick .contact-panel { place-items: center; align-content: center; }
 .contact-redesign .contact-benefits .contact-social-links a { text-decoration: none; }
 .contact-redesign .contact-benefits .contact-social-links a:hover { color: #d9ff64; }
