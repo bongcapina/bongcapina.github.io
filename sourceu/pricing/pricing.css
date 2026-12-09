@@ -1,0 +1,93 @@
+.pricing-page .contact-wrap { width: min(1100px, calc(100% - 40px)); }
+.pricing-page .pricing-intro {
+  background: linear-gradient(180deg, #05052ecc, #05052e38 24%, #05052e 82%) top / 100% min(66vw, 900px) no-repeat,
+    url('../about-us/bg-about.webp') center top / 100% auto no-repeat;
+}
+.pricing-page .pricing-hero {
+  display: grid;
+  grid-template-columns: 1.35fr .75fr;
+  align-items: start;
+  gap: clamp(28px, 7vw, 100px);
+  padding-block: clamp(56px, 8vw, 118px);
+}
+.pricing-page .pricing-hero h1 { font: 900 clamp(3rem, 7vw, 7rem)/.96 "Source Sans Pro", system-ui, sans-serif; }
+.pricing-page .pricing-hero .hero-tagline { font-size: .68em; letter-spacing: -.025em; }
+.pricing-page .pricing-hero .contact-kicker { color: #fff; }
+.pricing-page :is(.pricing-hero,.pricing-contact) .contact-kicker::before { content: none; }
+.pricing-page .pricing-hero .cta, .pricing-page .pricing-contact .cta { padding-inline: clamp(24px, 4vw, 48px); }
+.pricing-page .pricing-benefits { background: #10162f; }
+.pricing-page .pricing-benefits .contact-kicker { color: #b6bfd6; margin-bottom: 8px; }
+.pricing-page .pricing-benefits h2 { font-size: clamp(1.28rem, 2vw, 1.75rem); color: #d9ff64; }
+.pricing-page .pricing-benefits .included-list { border-top: 1px solid #3f5280; padding: 18px 0 0; margin-bottom: 0; list-style: none; }
+.pricing-page .pricing-benefits li { display: flex; gap: 8px; align-items: baseline; margin: 6px 0; }
+.pricing-page .pricing-benefits li::before { content: '✓'; color: #d9ff64; font-size: .75em; border: 1px solid currentColor; border-radius: 50%; width: 1.5em; text-align: center; line-height: 1.45; flex: none; }
+.pricing-page .pricing-process { padding: clamp(16px, 3vw, 44px) 0 clamp(52px, 8vw, 120px); }
+.pricing-page .ending-heading { font: 700 var(--georgia-display)/1.05 Georgia, serif; }
+.pricing-page .pricing-process h2 { text-align: center; }
+.pricing-page .pricing-process h2::before { margin-inline: auto; }
+.pricing-page .pricing-process .how-number { margin: 0 auto 20px; }
+.pricing-page .pricing-process .page-steps:not(.is-playing) li:first-child .how-number { background: #d9ff64; color: #05052e; }
+.pricing-page .pricing-step-card {
+  display: flex; align-items: end; padding: 16px; min-height: 0; aspect-ratio: 2 / 3; border-radius: 18px;
+  background: linear-gradient(transparent 36%, #05052ef0 100%), url("how2.webp") var(--step-position) center / 422% 100% no-repeat;
+}
+.pricing-page .pricing-step-card::after { content: none; }
+.pricing-page .pricing-step-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(180deg, #10184988, #07072cbb 75%, #05051cdd);
+  opacity: 0;
+  z-index: 0;
+}
+.pricing-page .pricing-step-copy { position: relative; z-index: 1; }
+.pricing-page .page-steps.is-playing > li:not(.is-active) > .pricing-step-card::before,
+.pricing-page .page-steps:not(.is-playing) > li:not(:first-child) > .pricing-step-card::before { opacity: 1; }
+.pricing-page .pricing-step-copy h3 { font-size: clamp(1.05rem, 1.7vw, 1.5rem); }
+.pricing-page main .pricing-step-copy p:not(.contact-kicker) { font-size: .85rem; line-height: 1.35; margin: 8px 0 0; }
+.pricing-page .pricing-lower {
+  background: linear-gradient(180deg,#05052e 2%,#05052e56 43%,var(--footer-fade-start)), url('../about-us/bg-about3.webp') center / cover no-repeat;
+}
+.pricing-page .pricing-included { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(26px, 5vw, 80px); padding-block: clamp(36px, 6vw, 90px); }
+.pricing-page .pricing-included .contact-kicker { color: #fff; }
+.pricing-page .pricing-included h2 em { display: block; font-size: .72em; }
+.pricing-page .pricing-included h2::before { content: none; }
+.pricing-page .pricing-included .faq-answers { width: 100%; margin: 0; }
+.pricing-page .pricing-included .faq-panel { margin: 0; gap: 14px; }
+.pricing-page .pricing-end { max-width: 910px; padding: clamp(30px, 4vw, 60px) 0 clamp(70px, 9vw, 135px); }
+.pricing-page .pricing-fees { display: grid; grid-template-columns: 1.25fr 1.75fr; gap: 20px; align-items: center; border-color: #d9ff6466; }
+.pricing-page .pricing-fees h2 { color: #d9ff64; font-size: clamp(1rem, 1.7vw, 1.5rem); text-transform: uppercase; }
+.pricing-page .pricing-fees .price-total { color: white; }
+.pricing-page .pricing-fees dl { display: grid; grid-template-columns: 1fr 1fr; margin: 0; }
+.pricing-page .pricing-fees dl div { display: block; padding: 8px 16px; border-top: 0; border-left: 1px solid #3f5280; }
+.pricing-page .pricing-fees dd { color: #d9ff64; font-size: clamp(1.4rem, 2.6vw, 2.4rem); }
+.pricing-page .pricing-contact { display: flex; justify-content: space-between; gap: 24px; align-items: center; flex-wrap: wrap; margin-top: 34px; }
+.pricing-page .pricing-contact h2 { font-size: clamp(1.7rem, 3.2vw, 2.65rem); }
+.pricing-page .pricing-contact p:last-child { margin: 8px 0 0; }
+@media (max-width: 760px) {
+  .pricing-page :is(.pricing-hero,.pricing-included,.pricing-fees) { grid-template-columns: 1fr; }
+  .pricing-page .pricing-process .page-steps { grid-template-columns: repeat(2, minmax(0,1fr)); }
+  .pricing-page .pricing-step-card { aspect-ratio: auto; min-height: 235px; }
+}
+@media (max-width: 390px) {
+  .pricing-page .pricing-process .page-steps { grid-template-columns: 1fr; }
+}
+
+.pricing-page .pricing-included > div:first-child > p:last-child {
+  max-inline-size: calc(var(--georgia-display) * 4.7);
+  text-wrap: pretty;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .pricing-page .pricing-process .how-number {
+    transition: background-color 300ms ease, color 300ms ease, transform 350ms ease;
+  }
+  .pricing-page .pricing-process .is-active > .how-number {
+    background: #d9ff64;
+    color: #05052e;
+    transform: scale(1.1);
+  }
+  .pricing-page .pricing-step-card::before { transition: opacity 350ms ease; }
+}
+
+.pricing-page .pricing-hero { padding-top: calc(84px + clamp(56px, 8vw, 118px)); }
