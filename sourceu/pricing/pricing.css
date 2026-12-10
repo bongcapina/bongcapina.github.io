@@ -1,7 +1,7 @@
 .pricing-page .contact-wrap { width: min(1100px, calc(100% - 40px)); }
 .pricing-page .pricing-intro {
-  background: linear-gradient(180deg, #05052ecc, #05052e38 24%, #05052e 82%) top / 100% min(66vw, 900px) no-repeat,
-    url('../about-us/bg-about.webp') center top / 100% auto no-repeat;
+  background: linear-gradient(180deg, #15224b05, #15224b03 24%, #05052e 100%) top / 100% min(66vw, 900px) no-repeat,
+    url('bg-pricing-intro.webp') center top / 100% auto no-repeat;
 }
 .pricing-page .pricing-hero {
   display: grid;
@@ -29,7 +29,7 @@
 .pricing-page .pricing-process .page-steps:not(.is-playing) li:first-child .how-number { background: #d9ff64; color: #05052e; }
 .pricing-page .pricing-step-card {
   display: flex; align-items: end; padding: 16px; min-height: 0; aspect-ratio: 2 / 3; border-radius: 18px;
-  background: linear-gradient(transparent 36%, #05052ef0 100%), url("how2.webp") var(--step-position) center / 422% 100% no-repeat;
+  background: linear-gradient(transparent 43%, #0f173c04 62%, #080c20c7 100%), url("how2.webp") var(--step-position) center / 422% 100% no-repeat;
 }
 .pricing-page .pricing-step-card::after { content: none; }
 .pricing-page .pricing-step-card::before {
@@ -37,7 +37,7 @@
   position: absolute;
   inset: 0;
   pointer-events: none;
-  background: linear-gradient(180deg, #10184988, #07072cbb 75%, #05051cdd);
+  background: linear-gradient(180deg, #15224b04, #0f173c06 75%, #0f173c0a);
   opacity: 0;
   z-index: 0;
 }
@@ -47,7 +47,7 @@
 .pricing-page .pricing-step-copy h3 { font-size: clamp(1.05rem, 1.7vw, 1.5rem); }
 .pricing-page main .pricing-step-copy p:not(.contact-kicker) { font-size: .85rem; line-height: 1.35; margin: 8px 0 0; }
 .pricing-page .pricing-lower {
-  background: linear-gradient(180deg,#05052e 2%,#05052e56 43%,var(--footer-fade-start)), url('../about-us/bg-about3.webp') center / cover no-repeat;
+  background: linear-gradient(180deg,#05052e 0%,#15224b03 32%,#0f173c05 76%,var(--footer-fade-start)), url('bg-pricing.webp') center / cover no-repeat;
 }
 .pricing-page .pricing-included { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(26px, 5vw, 80px); padding-block: clamp(36px, 6vw, 90px); }
 .pricing-page .pricing-included .contact-kicker { color: #fff; }
@@ -91,3 +91,34 @@
 }
 
 .pricing-page .pricing-hero { padding-top: calc(84px + clamp(56px, 8vw, 118px)); }
+
+.pricing-page .pricing-hero > div { container-type: inline-size; }
+.pricing-page .pricing-hero .pricing-taglines {
+  display: grid;
+  overflow: hidden;
+  font-size: min(.68em, 8.8cqw);
+  line-height: 1.16;
+}
+.pricing-taglines > span {
+  grid-area: 1 / 1;
+  display: grid;
+  align-content: center;
+  padding-inline-end: .12em;
+}
+@media (prefers-reduced-motion: reduce) {
+  .pricing-taglines > span:not(:first-child) { visibility: hidden; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .pricing-taglines > span {
+    animation: pricing-text-carousel 3s cubic-bezier(.4, 0, .2, 1) infinite;
+  }
+  .pricing-taglines > span:nth-child(2) { animation-delay: -2s; }
+  .pricing-taglines > span:nth-child(3) { animation-delay: -1s; }
+}
+@keyframes pricing-text-carousel {
+  0%, 18.3333%, 100% { opacity: 1; transform: translateY(0); }
+  33.3333% { opacity: .65; transform: translateY(-100%); }
+  33.34%, 84.99% { opacity: 0; transform: translateY(100%); }
+  85% { opacity: .65; transform: translateY(100%); }
+}

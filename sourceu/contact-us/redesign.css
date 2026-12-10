@@ -1,6 +1,6 @@
 .contact-redesign .contact-wrap { width: min(1120px, calc(100% - 40px)); }
 .contact-redesign .contact-redesign-hero {
-  background: linear-gradient(180deg,#05052e5c, transparent 35%, #05052e 100%), url('bg-contact.webp') center / cover;
+  background: linear-gradient(180deg,#15224b03 0%, transparent 20%, transparent 83%, #05052e 100%), url('bg-contact-hero.webp') center / cover;
 }
 .contact-redesign .contact-redesign-hero > .contact-wrap:first-child {
   grid-template-columns: 1.35fr .85fr;
@@ -35,7 +35,6 @@
 .contact-redesign .contact-office-list article { background:none; border:0; padding:10px; }
 .contact-redesign .contact-office-list h3 { color:#d9ff64; }
 .contact-redesign .contact-office-list .contact-kicker { margin-bottom:7px; color:#fff; }
-.contact-redesign .contact-path-cards { display:grid; gap:16px; text-align:center; }
 .contact-redesign .contact-redesign-close p { max-width:600px; margin-inline:auto; }
 @media(max-width:800px) {
   .contact-redesign .contact-redesign-hero > .contact-wrap:first-child,.contact-redesign .contact-split { grid-template-columns:1fr; }
@@ -124,18 +123,24 @@
 }
 .contact-redesign .contact-paths .contact-split { grid-template-columns: .85fr 1.15fr; }
 .contact-redesign .contact-paths :is(h2, #paths-title + p) { max-inline-size: 24rem; }
-.contact-redesign .contact-path-cards .contact-panel { padding: 20px; }
-.contact-redesign main .contact-path-cards .contact-panel > p:not(.contact-kicker) {
-  font-size: .95rem;
-  line-height: 1.5;
-  text-wrap: pretty;
-}
 @media (max-width: 800px) {
   .contact-redesign .contact-paths .contact-split { grid-template-columns: 1fr; }
 }
 
-.contact-redesign .contact-paths { background:linear-gradient(180deg,#05052e, transparent, #05052e),url('bg-contact2.webp') center / cover; }
-.contact-redesign .contact-redesign-close { background: url('bg-contact3.webp') center / cover; }
+.contact-redesign .contact-closing-sections {
+  position: relative;
+  isolation: isolate;
+}
+.contact-redesign .contact-closing-sections::before {
+  content: '';
+  position: absolute;
+  inset: min(25%, 410px) 0 0;
+  z-index: -1;
+  pointer-events: none;
+  background: linear-gradient(180deg, #05052e, transparent 10%, transparent 88%, var(--footer-fade-start)),
+    url('bg-contact-closing.webp') center / cover no-repeat;
+}
+.contact-redesign .contact-redesign-close::before { content: none; }
 .contact-redesign .globe-office-pulse {
   position: absolute;
   width: 3.1%;
@@ -157,4 +162,12 @@
 @keyframes office-pulse {
   from { opacity: 1; transform: translate(-50%,-50%) scale(.9); }
   to { opacity: 0; transform: translate(-50%,-50%) scale(2.25); }
+}
+
+.contact-redesign .contact-paths {
+  padding-block: calc(clamp(44px, 7vw, 88px) + clamp(32px, 5.7vw, 87px));
+}
+.contact-redesign .contact-redesign-close {
+  padding-block-start: clamp(36px, 4vw, 64px);
+  padding-block-end: calc(clamp(44px, 7vw, 88px) + clamp(30px, 5.1vw, 78px) + clamp(44px, 6.6vw, 101.4px));
 }

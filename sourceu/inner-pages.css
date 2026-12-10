@@ -1,4 +1,4 @@
-.inner-page .page-hero { background: linear-gradient(180deg,#05052e 0%,#05052e91 45%,#05052e 100%),var(--page-art) center / cover; }
+.inner-page .page-hero { background: linear-gradient(180deg,#05052e 0%,#15224b04 45%,#05052e 100%),var(--page-art) center / cover; }
 .inner-page .page-hero .contact-wrap { display: block; max-width: 920px; text-align: center; }
 .inner-page .page-hero .contact-kicker::before { margin-inline: auto; }
 .inner-page .page-hero p:not(.contact-kicker) { max-width: 650px; margin: 24px auto; }

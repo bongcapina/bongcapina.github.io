@@ -1,7 +1,7 @@
 .about-page { --about-width: min(1100px, calc(100% - 40px)); }
 .about-page .about-wrap { width: var(--about-width); margin-inline: auto; }
 .about-page .about-intro, .about-page .about-band, .about-page .about-close {
-  background: linear-gradient(180deg,#05052e26 0%, transparent 30%, #05052e 90%), var(--about-art) center top / cover no-repeat;
+  background: linear-gradient(180deg,#15224b03 0%, transparent 25%, #05052e 100%), var(--about-art) center top / cover no-repeat;
 }
 .about-page .about-intro { --about-art: url('bg-about.webp'); background-size: auto, 100% auto; }
 .about-page .about-hero { padding: clamp(106px,10vw,156px) 0 clamp(52px,7vw,100px); }
@@ -17,7 +17,7 @@
 .about-page .about-story { padding-block: 14px clamp(60px,8vw,116px); }
 .about-page .story-copy > :first-child { margin-top: 0; font-size: 1.35rem; line-height: 1.25; font-weight: 700; color: white; }
 .about-page .story-copy p { margin-block: 0 20px; }
-.about-page .about-band { background-image: linear-gradient(180deg,#05052e 0%,transparent 25%, transparent 70%,#05052e 100%),var(--about-art); }
+.about-page .about-band { background-image: linear-gradient(180deg,#05052e 0%,transparent 7%, transparent 93%,#05052e 100%),var(--about-art); }
 /* Start the image behind the final story paragraphs. */
 .about-page #turning-point { position: relative; isolation: isolate; background: none; }
 .about-page #turning-point::before {
@@ -25,7 +25,7 @@
   position: absolute;
   z-index: -1;
   inset: calc(-1 * clamp(120px, 19vw, 290px)) 0 0;
-  background: linear-gradient(180deg, #05052e 0%, transparent 24%, transparent 83%, #05052e 100%),
+  background: linear-gradient(180deg, #05052e 0%, transparent 7%, transparent 93%, #05052e 100%),
     url('bg-about2.webp') center / cover no-repeat;
   pointer-events: none;
 }
@@ -35,7 +35,7 @@
 .about-page .about-milestones svg { display: block; color: #d9ff64; margin: 0 auto 8px; }
 .about-page .about-lessons { margin-bottom: 0; }
 .about-page .about-lesson { display: flex; flex-direction: column; justify-content: end; min-height: 0; padding: 12px; position: relative; isolation: isolate; overflow: hidden; border: 0; border-radius: 20px; aspect-ratio: 1; background: #080818;
-  background-image: linear-gradient(180deg, transparent 32%, #08081844 57%, #080818c9 100%), url('3photos.webp');
+  background-image: linear-gradient(180deg, transparent 43%, #0f173c04 62%, #080c2099 100%), url('3photos.webp');
   background-size: cover, auto max(100%, 29cqw);
   background-position: center, var(--lesson-photo-position) top;
   background-repeat: no-repeat; }
@@ -59,7 +59,7 @@
 .about-page .about-purpose { align-items: center; }
 .about-page .purpose-accent { display: block; color: #d9ff64; }
 .about-page .about-purpose img { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; object-position: center 28%; border-radius: 18px; }
-.about-page .about-close { --about-art:url('bg-about4.webp'); background-image: linear-gradient(180deg,#05052e,transparent 28%, transparent 65%,var(--footer-fade-start)),var(--about-art); }
+.about-page .about-close { --about-art:url('bg-about4.webp'); background-image: linear-gradient(180deg,#05052e,transparent 7%, transparent 93%,var(--footer-fade-start)),var(--about-art); }
 .about-page .about-actions { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
 @media(max-width:760px) {
   .about-page .about-intro { background-size: auto, auto 580px; }
@@ -79,7 +79,7 @@
 .about-page :is(#story, #why, #purpose) .contact-kicker { color: #fff; }
 .about-page :is(#turning-point-title, #approach-title) > span { font-size: .82em; }
 
-.about-page .about-hero .contact-kicker { color: #fff; }
+.about-page .about-hero .contact-kicker { color: #d9ff64; }
 .about-page .about-hero .contact-kicker::before { content: none; }
 
 .about-page #why { background: #050529; }
@@ -124,7 +124,7 @@
   inset: -20% 0 0;
   z-index: -1;
   pointer-events: none;
-  background: linear-gradient(180deg,#05052e,transparent 28%,transparent 65%,var(--footer-fade-start)),
+  background: linear-gradient(180deg,#05052e,transparent 7%,transparent 93%,var(--footer-fade-start)),
     var(--about-art) center top / cover no-repeat;
 }
 .about-page #purpose > .about-wrap { position: relative; z-index: 1; }

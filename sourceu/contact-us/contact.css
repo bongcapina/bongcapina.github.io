@@ -2,7 +2,7 @@
 .contact-page [aria-current="page"], .contact-page .contact-kicker { color: #d9ff64; }
 .contact-page a:focus-visible { outline: 2px solid #d9ff64; outline-offset: 5px; }
 .contact-hero {
-  background: linear-gradient(180deg, #05052e 0%, #05052e7a 45%, #05052e 100%),
+  background: linear-gradient(180deg, #05052e 0%, #15224b03 45%, #05052e 100%),
     url('../exceptional-hire-background.webp') center 42% / cover;
 }
 .contact-wrap { width: min(1100px, calc(100% - 40px)); margin-inline: auto; }
@@ -34,4 +34,12 @@
 .contact-next { padding-bottom: clamp(60px, 9vw, 120px); background: linear-gradient(#05052e 75%, var(--footer-fade-start)); }
 @media (max-width: 800px) {
   .contact-hero .contact-wrap, .contact-grid, .contact-grid.contact-audiences { grid-template-columns: 1fr; }
+}
+
+.contact-page .contact-path-cards { display:grid; gap:16px; text-align:center; }
+.contact-page .contact-path-cards .contact-panel { padding: 20px; }
+.contact-page main .contact-path-cards .contact-panel > p:not(.contact-kicker) {
+  font-size: .95rem;
+  line-height: 1.5;
+  text-wrap: pretty;
 }
