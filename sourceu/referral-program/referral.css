@@ -1,3 +1,4 @@
+.referral-page { --referral-image-tint: rgb(5 5 46 / 70%); }
 .referral-page .contact-wrap { max-width: 980px; }
 .referral-page .referral-hero {
   text-align: center;
@@ -5,6 +6,7 @@
 }
 .referral-opening {
   background: linear-gradient(180deg, #05052e 0%, transparent 20%, transparent 38%, #05052eb3 74%, #05052e 100%),
+    linear-gradient(var(--referral-image-tint), var(--referral-image-tint)),
     url('bg-referral.webp') center / cover no-repeat;
 }
 .referral-hero h1 em, .referral-heading em { display: block; }
@@ -24,6 +26,7 @@
 .referral-page main .referral-steps p:not(.contact-kicker) { font-size: .9375rem; }
 .referral-middle {
   background: linear-gradient(180deg, #05052e, #05052e42 26%, #05052e85 58%, #05052e 92%),
+    linear-gradient(var(--referral-image-tint), var(--referral-image-tint)),
     url('bg-referral2.webp') center / cover no-repeat;
 }
 .referral-split { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(24px, 7vw, 100px); align-items: center; }
@@ -66,6 +69,7 @@
   z-index: -1;
   pointer-events: none;
   background: linear-gradient(180deg, #05052e 0%, #05052e00 24%, #05052e00 76%, #05052e 100%),
+    linear-gradient(var(--referral-image-tint), var(--referral-image-tint)),
     url('bg-referral3.webp') center / cover no-repeat;
 }
 .referral-callout { display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap; }

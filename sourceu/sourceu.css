@@ -340,7 +340,7 @@ header{position:absolute;inset:0 0 auto;z-index:2;background:transparent}
 }
 .how-card::before{
   content:'';position:absolute;inset:0;z-index:1;pointer-events:none;
-  background:linear-gradient(180deg,rgb(21 34 75 / 2%),rgb(15 23 60 / 3%));
+  background:rgb(8 19 60 / 60%);
   opacity:1;transition:opacity 380ms ease;
 }
 .how-card.is-playing::before{opacity:0}

@@ -1,6 +1,7 @@
+.contact-redesign { --contact-image-tint: rgb(5 5 46 / 70%); }
 .contact-redesign .contact-wrap { width: min(1120px, calc(100% - 40px)); }
 .contact-redesign .contact-redesign-hero {
-  background: linear-gradient(180deg,#15224b03 0%, transparent 20%, transparent 83%, #05052e 100%), url('bg-contact-hero.webp') center / cover;
+  background: linear-gradient(180deg,#15224b03 0%, transparent 20%, transparent 83%, #05052e 100%), linear-gradient(var(--contact-image-tint), var(--contact-image-tint)), url('bg-contact-hero.webp') center / cover;
 }
 .contact-redesign .contact-redesign-hero > .contact-wrap:first-child {
   grid-template-columns: 1.35fr .85fr;
@@ -138,7 +139,7 @@
   z-index: -1;
   pointer-events: none;
   background: linear-gradient(180deg, #05052e, transparent 10%, transparent 88%, var(--footer-fade-start)),
-    url('bg-contact-closing.webp') center / cover no-repeat;
+    linear-gradient(var(--contact-image-tint), var(--contact-image-tint)), url('bg-contact-closing.webp') center / cover no-repeat;
 }
 .contact-redesign .contact-redesign-close::before { content: none; }
 .contact-redesign .globe-office-pulse {

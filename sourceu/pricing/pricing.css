@@ -1,7 +1,8 @@
+.pricing-page { --pricing-image-tint: rgb(5 5 46 / 70%); }
 .pricing-page .contact-wrap { width: min(1100px, calc(100% - 40px)); }
 .pricing-page .pricing-intro {
   background: linear-gradient(180deg, #15224b05, #15224b03 24%, #05052e 100%) top / 100% min(66vw, 900px) no-repeat,
-    url('bg-pricing-intro.webp') center top / 100% auto no-repeat;
+    linear-gradient(var(--pricing-image-tint), var(--pricing-image-tint)), url('bg-pricing-intro.webp') center top / 100% auto no-repeat;
 }
 .pricing-page .pricing-hero {
   display: grid;
@@ -29,7 +30,7 @@
 .pricing-page .pricing-process .page-steps:not(.is-playing) li:first-child .how-number { background: #d9ff64; color: #05052e; }
 .pricing-page .pricing-step-card {
   display: flex; align-items: end; padding: 16px; min-height: 0; aspect-ratio: 2 / 3; border-radius: 18px;
-  background: linear-gradient(transparent 43%, #0f173c04 62%, #080c20c7 100%), url("how2.webp") var(--step-position) center / 422% 100% no-repeat;
+  background: linear-gradient(transparent 43%, #0f173c04 62%, #080c20c7 100%), linear-gradient(var(--pricing-image-tint), var(--pricing-image-tint)), url("how2.webp") var(--step-position) center / 422% 100% no-repeat;
 }
 .pricing-page .pricing-step-card::after { content: none; }
 .pricing-page .pricing-step-card::before {
@@ -47,7 +48,7 @@
 .pricing-page .pricing-step-copy h3 { font-size: clamp(1.05rem, 1.7vw, 1.5rem); }
 .pricing-page main .pricing-step-copy p:not(.contact-kicker) { font-size: .85rem; line-height: 1.35; margin: 8px 0 0; }
 .pricing-page .pricing-lower {
-  background: linear-gradient(180deg,#05052e 0%,#15224b03 32%,#0f173c05 76%,var(--footer-fade-start)), url('bg-pricing.webp') center / cover no-repeat;
+  background: linear-gradient(180deg,#05052e 0%,#15224b03 32%,#0f173c05 76%,var(--footer-fade-start)), linear-gradient(var(--pricing-image-tint), var(--pricing-image-tint)), url('bg-pricing.webp') center / cover no-repeat;
 }
 .pricing-page .pricing-included { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(26px, 5vw, 80px); padding-block: clamp(36px, 6vw, 90px); }
 .pricing-page .pricing-included .contact-kicker { color: #fff; }
