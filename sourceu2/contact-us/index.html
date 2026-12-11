@@ -21,7 +21,7 @@
         <p>Get help with your first offshore hire, grow your team, or ask us how to find your next role with an overseas company.</p>
         <div class="contact-quick"><div class="contact-panel"><strong>Australia</strong><a class="contact-phone" href="tel:+61489943328">+61 489 943 328</a><small>Sydney office</small></div><div class="contact-panel"><strong>United States</strong><a class="contact-phone" href="tel:+14156043371">+1 (415) 604-3371</a><small>San Francisco office</small></div><div class="contact-panel"><strong>United Kingdom</strong><a class="contact-phone" href="tel:+44203608618">+44 20 3608 618</a><small>London office</small></div></div>
       </div>
-      <form class="contact-panel contact-message" id="message" method="post" aria-labelledby="message-title">
+      <form class="contact-panel contact-message" id="message" action="https://formsubmit.co/bongcapina@gmail.com" method="post" aria-labelledby="message-title">
         <h2 id="message-title">Ready to Save Cost &amp; Grow?</h2>
         <div class="contact-fields">
           <label>Your Name <span aria-hidden="true">*</span><input name="name" placeholder="Your name" autocomplete="name" required maxlength="120"></label>
@@ -29,9 +29,9 @@
           <label>Phone Number<input type="tel" name="phone" placeholder="Your phone number" autocomplete="tel" maxlength="40"></label>
           <label>Your Message <span aria-hidden="true">*</span><textarea name="message" placeholder="Tell us a little about what you need…" required maxlength="600"></textarea></label>
         </div>
-        <button class="job" type="submit" disabled>Find Out How</button>
-        <small id="message-status" role="status">Preview only. Your message has not been sent.</small>
-        <noscript><p><a href="tel:+61489943328">Call our Sydney office</a> to get in touch.</p></noscript>
+        <input type="hidden" name="_subject" value="New SourceU contact enquiry">
+        <div hidden><input type="text" name="_honey" tabindex="-1" autocomplete="off"></div>
+        <button class="job" type="submit">Find Out How</button>
       </form>
     </div>
     <ul class="contact-wrap contact-benefits">
@@ -89,7 +89,6 @@
         <div class="ending-actions">
           <a class="cta ending-cta" href="../pricing/">Explore Hiring<img src="../arrow-down-right.svg" alt="" width="24" height="24"></a>
           <a class="cta ending-cta ending-secondary" href="#message">I’m Looking for Work</a>
-          <button class="cta ending-cta ending-secondary" type="button" disabled>Connect to Calendly</button>
         </div>
       </div>
     </section>
@@ -111,7 +110,6 @@
 <path d="M7 17L17 7M17 17L17 7L7 7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
 </svg>
 </button>
-<script src="message.js" defer></script>
 <script src="../back-to-top.js" defer></script>
 </body>
 </html>
