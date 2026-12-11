@@ -24,3 +24,18 @@
 }
 .contact-feedback::backdrop { background: rgb(5 5 46 / 75%); }
 .contact-feedback p { margin: 12px 0 20px; }
+
+.contact-feedback:has(#formspree-thanks:not([hidden])) {
+  width: min(620px, calc(100% - 32px));
+  max-height: calc(100dvh - 32px);
+  overflow: auto;
+}
+#formspree-thanks iframe {
+  display: block;
+  width: 100%;
+  height: clamp(200px, 48dvh, 420px);
+  border: 0;
+  border-radius: 12px;
+  background: white;
+}
+#formspree-thanks a { text-decoration: underline; }
