@@ -9,6 +9,7 @@
   <link rel="stylesheet" href="contact.css">
 <link rel="stylesheet" href="redesign.css">
 <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="stylesheet" href="contact-feedback.css">
 </head>
 <body class="contact-page contact-redesign">
 <header><a class="logo" href="../">Source<span>U</span></a><nav><a href="../about-us/">About</a><a href="../#savings">Roles</a><a href="../#how">How it Works</a><a href="../pricing/">Pricing</a><a href="../#faqs">FAQs</a><a href="../referral-program/">Referral Programs</a><a href="./" aria-current="page">Contact</a></nav><a class="job" href="https://appv2.sourceu.ai/guest/dashboard?_gl=1%2A1b65p6k%2A_ga%2AODMyNDA5NjE1LjE3OTMyMjg4NzM.%2A_ga_MVWY7ZZ69R%2AczE3OTY5NjI1OTAkbzEkZzAkdDE3OTY5NjI1OTAkajYwJGwwJGgw">Finding Talent</a></header>
@@ -30,7 +31,7 @@
           <label>Your Message <span aria-hidden="true">*</span><textarea name="message" placeholder="Tell us a little about what you need…" required maxlength="600"></textarea></label>
         </div>
         <div hidden><input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></div>
-        <button class="job" type="submit">Find Out How</button>
+        <button class="job" type="submit"><span class="contact-submit-label">Find Out How</span><span class="contact-submit-spinner" aria-hidden="true"></span></button>
       </form>
     </div>
     <ul class="contact-wrap contact-benefits">
@@ -110,5 +111,11 @@
 </svg>
 </button>
 <script src="../back-to-top.js" defer></script>
+<dialog class="contact-feedback" id="contact-feedback" aria-labelledby="contact-feedback-title" aria-describedby="contact-feedback-description">
+  <h2 id="contact-feedback-title"></h2>
+  <p id="contact-feedback-description"></p>
+  <form method="dialog"><button class="job" autofocus>Close</button></form>
+</dialog>
+<script src="contact-feedback.js" defer></script>
 </body>
 </html>

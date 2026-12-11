@@ -1,0 +1,26 @@
+.contact-submit-spinner { display: none; }
+.contact-message[aria-busy="true"] .contact-submit-spinner {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  margin-inline-start: .6em;
+  vertical-align: -.13em;
+  border: 2px solid currentColor;
+  border-inline-end-color: transparent;
+  border-radius: 50%;
+  animation: contact-submit-spin .75s linear infinite;
+}
+@keyframes contact-submit-spin { to { transform: rotate(1turn); } }
+@media (prefers-reduced-motion: reduce) {
+  .contact-message[aria-busy="true"] .contact-submit-spinner { animation: none; }
+}
+.contact-feedback {
+  width: min(440px, calc(100% - 32px));
+  padding: 28px;
+  border: 1px solid #3f5280;
+  border-radius: 20px;
+  background: #121d38;
+  color: white;
+}
+.contact-feedback::backdrop { background: rgb(5 5 46 / 75%); }
+.contact-feedback p { margin: 12px 0 20px; }
