@@ -1,0 +1,89 @@
+.referral-page { --referral-image-tint: rgb(5 5 46 / 70%); }
+.referral-page .contact-wrap { max-width: 980px; }
+.referral-page .referral-hero {
+  text-align: center;
+  padding-block: clamp(72px, 11vw, 155px) clamp(110px, 14vw, 210px);
+}
+.referral-opening {
+  background: linear-gradient(180deg, #05052e 0%, transparent 20%, transparent 38%, #05052eb3 74%, #05052e 100%),
+    var(--media-navy-wash), linear-gradient(var(--referral-image-tint), var(--referral-image-tint)),
+    url('bg-referral.webp') center / cover no-repeat;
+}
+.referral-hero h1 em, .referral-heading em { display: block; }
+.referral-page :is(.referral-opening, section[aria-labelledby="referral-fit-title"], section[aria-labelledby="referral-reward-title"] .referral-center) .contact-kicker { color: #fff; }
+.referral-hero .contact-kicker::before { display: none; }
+.referral-hero .referral-intro { max-width: 620px; margin: 20px auto; }
+.referral-page .ending-actions { margin-top: 20px; }
+.referral-page .referral-heading { font-family: Georgia, serif; }
+.referral-heading em { margin-bottom: 5px; }
+.referral-steps { margin-top: 36px; }
+.referral-steps .contact-panel { text-align: center; padding: clamp(20px, 2.6vw, 32px); }
+.referral-steps .how-number {
+  display: grid; place-items: center; width: 40px; height: 40px; margin: 0 auto 14px;
+  border-radius: 50%; background: #d9ff64; color: #05052e; font-weight: 900;
+}
+.referral-steps p { margin-bottom: 0; }
+.referral-page main .referral-steps p:not(.contact-kicker) { font-size: .9375rem; }
+.referral-middle {
+  background: linear-gradient(180deg, #05052e, #05052e42 26%, #05052e85 58%, #05052e 92%),
+    var(--media-navy-wash), linear-gradient(var(--referral-image-tint), var(--referral-image-tint)),
+    url('bg-referral2.webp') center / cover no-repeat;
+}
+.referral-split { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(24px, 7vw, 100px); align-items: center; }
+.referral-eligibility { list-style: none; margin: 0; }
+.referral-eligibility li { position: relative; padding-left: 28px; }
+.referral-eligibility li + li { margin-top: 16px; }
+.referral-eligibility li::before {
+  content: '✓';
+  position: absolute;
+  inset: .15em auto auto 0;
+  display: grid;
+  place-items: center;
+  width: 1.5em;
+  aspect-ratio: 1;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  color: #d9ff64;
+  font-size: .75em;
+  line-height: 1;
+}
+.referral-center { text-align: center; }
+.referral-center .contact-kicker::before { margin-inline: auto; }
+.referral-reward { margin-top: 40px; }
+.referral-amount { display: block; font-size: clamp(4rem, 9vw, 7rem); font-weight: 900; line-height: 1; }
+.referral-reward > div:first-child h3 { font: 700 clamp(1.8rem, 4vw, 2.9rem)/1 Georgia, serif; color: #d9ff64; }
+
+.referral-page .referral-faq-section .contact-kicker { color: #fff; }
+.referral-faq-section {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background-color: #05052e;
+}
+/* Keep the photo crop independent of the accordion height. */
+.referral-faq-section::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto;
+  height: clamp(660px, 56vw, 1100px);
+  z-index: -1;
+  pointer-events: none;
+  background: linear-gradient(180deg, #05052e 0%, #05052e00 24%, #05052e00 76%, #05052e 100%),
+    var(--media-navy-wash), linear-gradient(var(--referral-image-tint), var(--referral-image-tint)),
+    url('bg-referral3.webp') center / cover no-repeat;
+}
+.referral-callout { display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap; }
+.referral-callout > div { max-width: 540px; }
+.referral-faq { max-width: 650px; margin: 28px auto 0; text-align: left; }
+.referral-faq details { border: 1px solid #3f5280; border-radius: 12px; background: #121d38; }
+.referral-faq details + details { margin-top: 12px; }
+.referral-faq summary { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 18px 20px; font-weight: 700; cursor: pointer; list-style: none; }
+.referral-faq summary::-webkit-details-marker { display: none; }
+.referral-faq summary::after { content: '+'; color: #d9ff64; }
+.referral-faq details[open] summary::after { content: '−'; }
+.referral-faq details p { margin: 0; padding: 0 20px 18px; }
+.referral-faq summary:focus-visible { outline: 2px solid #d9ff64; outline-offset: 3px; border-radius: inherit; }
+@media (max-width: 800px) {
+  .referral-split { grid-template-columns: 1fr; }
+  .referral-eligibility { grid-row: 2; }
+}
