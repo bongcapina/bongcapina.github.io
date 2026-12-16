@@ -16,14 +16,6 @@
 .referral-page .ending-actions { margin-top: 20px; }
 .referral-page .referral-heading { font-family: Georgia, serif; }
 .referral-heading em { margin-bottom: 5px; }
-.referral-steps { margin-top: 36px; }
-.referral-steps .contact-panel { text-align: center; padding: clamp(20px, 2.6vw, 32px); }
-.referral-steps .how-number {
-  display: grid; place-items: center; width: 40px; height: 40px; margin: 0 auto 14px;
-  border-radius: 50%; background: #d9ff64; color: #05052e; font-weight: 900;
-}
-.referral-steps p { margin-bottom: 0; }
-.referral-page main .referral-steps p:not(.contact-kicker) { font-size: .9375rem; }
 .referral-middle {
   background: linear-gradient(180deg, #05052e, #05052e42 26%, #05052e85 58%, #05052e 92%),
     var(--media-navy-wash), linear-gradient(var(--referral-image-tint), var(--referral-image-tint)),
@@ -86,4 +78,7 @@
 @media (max-width: 800px) {
   .referral-split { grid-template-columns: 1fr; }
   .referral-eligibility { grid-row: 2; }
+}
+@media (651px <= width <= 950px) {
+  .referral-page .referral-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }

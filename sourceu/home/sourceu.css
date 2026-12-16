@@ -361,9 +361,9 @@ header{position:absolute;inset:0 0 auto;z-index:2;background:transparent}
 }
 
 .review-list h3{display:flex;align-items:center;gap:8px}
-.google-icon{flex:none}
-.review-card[hidden]{display:none}
-.review-card{min-height:150px}
+
+
+
 .section-pager{margin:8px 0 0;gap:12px}
 .section-pager .dots{flex-wrap:wrap;justify-content:center;gap:4px}
 .section-pager > button{flex:none}
@@ -455,10 +455,7 @@ header{position:absolute;inset:0 0 auto;z-index:2;background:transparent}
 @media(max-width:360px){.controls .dots{gap:5px}.controls{gap:8px}}
 
 .faq-contact-button{margin-top:10px}
-.review-card blockquote{
-  display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;
-  overflow:hidden;min-height:4.5em;
-}
+
 
 .ending-book{
   position:relative;isolation:isolate;overflow:hidden;max-width:none;
@@ -867,4 +864,71 @@ button,input{font-family:inherit}
 
   .mobile-header-menu nav a { padding: 11px 14px; }
   .mobile-header-menu nav .job { margin-top: 6px; text-align: center; }
+}
+
+.review-card h4{margin:0;color:#d9ff64;font-size:1.0625rem}
+.review-card blockquote p{margin:0}
+.review-card blockquote p+p{margin-top:.6em}
+.review-card figcaption{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;font-weight:400;overflow-wrap:anywhere}
+.review-card figcaption a{text-decoration:none}
+.review-card figcaption a:is(:hover,:focus-visible){color:#d9ff64}
+.review-logo{display:block;width:108px;height:auto;overflow:hidden}
+
+.review-list [hidden]{display:none}
+.review-list.is-paginated .review-pages{margin:0;justify-content:center}
+@media(min-width:761px){
+  .review-list.is-paginated{
+    contain:size;
+    align-content:stretch;
+    grid-template-rows:auto minmax(0,1fr) auto;
+  }
+  .review-list.is-paginated .review-card{overflow:auto}
+}
+
+/* Shared numbered cards for Our Approach and Referral Program. */
+.contact-page main .numbered-steps .contact-panel { padding: 18px; position: relative; isolation: isolate; overflow: hidden; }
+.contact-page main .numbered-steps .contact-panel::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: rgb(5 5 46 / 70%);
+  opacity: 0;
+}
+.contact-page main .numbered-steps.is-playing > .contact-panel:not(.is-active)::before { opacity: 1; }
+.contact-page main .numbered-steps.is-playing > .contact-panel:not(.is-active) > :is(h3, p) { opacity: .5; }
+@media (prefers-reduced-motion: no-preference) {
+  .contact-page main .numbered-steps .contact-panel::before { transition: opacity 350ms ease; }
+}
+.contact-page main .numbered-steps .how-number { margin: 0 auto 16px; background: #d9ff64; color: #05052e; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .contact-page main .numbered-steps .contact-panel {
+    transition: transform 450ms ease, border-color 450ms ease, box-shadow 450ms ease;
+  }
+  .contact-page main .numbered-steps.is-playing .how-number {
+    background: #233c86;
+    color: #fff;
+    transition: background-color 300ms ease, color 300ms ease, transform 450ms ease;
+  }
+  .contact-page main .numbered-steps .is-active {
+    transform: translateY(-5px);
+    border-color: #d9ff64;
+    box-shadow: 0 8px 24px #05052e99;
+  }
+  .contact-page main .numbered-steps .is-active .how-number {
+    background: #d9ff64;
+    color: #05052e;
+    transform: scale(1.1);
+  }
+}
+
+.contact-page main .numbered-steps { text-align: center; }
+.contact-page main .numbered-steps p:not(.contact-kicker) { margin-inline: auto; margin-bottom: 0; font-size: .875rem; line-height: 1.4; }
+@media (min-width: 1050px) {
+  .contact-page main .numbered-steps h3 {
+    font-size: clamp(1rem, 1.5vw, 1.25rem);
+    white-space: nowrap;
+  }
 }

@@ -186,3 +186,22 @@
   padding-block-start: clamp(36px, 4vw, 64px);
   padding-block-end: calc(clamp(44px, 7vw, 88px) + clamp(30px, 5.1vw, 78px) + clamp(44px, 6.6vw, 101.4px));
 }
+
+.contact-redesign .contact-paths .talent-profile-link {
+  display: inline-flex;
+  align-items: center;
+  padding-block: 1rem;
+}
+
+.contact-redesign .contact-path-cards > .contact-panel {
+  --button-space: 20px;
+  padding-block-end: var(--button-space);
+}
+
+.contact-redesign .contact-path-cards > .contact-panel > p {
+  margin-block-end: 0;
+}
+
+.contact-redesign .contact-path-cards > .contact-panel > a {
+  margin-block: var(--button-space) 0;
+}

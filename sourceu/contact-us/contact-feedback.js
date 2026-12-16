@@ -52,7 +52,7 @@ form.addEventListener('submit', async event => {
       signal: controller.signal
     });
     const result = await response.json();
-    if (!response.ok || result.ok === false || result.errors?.length) {
+    if (!response.ok || result?.ok !== true) {
       throw new Error('Submission rejected');
     }
     form.reset();

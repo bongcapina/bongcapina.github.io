@@ -40,21 +40,6 @@
   background-repeat: no-repeat; }
 .about-page .about-lesson .contact-kicker { margin-bottom: 8px; }
 .about-page .about-lesson p:last-child { margin-top: 8px; }
-.about-page #approach .page-steps .contact-panel { padding: 18px; position: relative; isolation: isolate; overflow: hidden; }
-.about-page #approach .page-steps .contact-panel::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  pointer-events: none;
-  background: linear-gradient(180deg, #10184988, #07072cbb 75%, #05051cdd);
-  opacity: 0;
-}
-.about-page #approach .page-steps.is-playing > li:not(.is-active)::before { opacity: 1; }
-@media (prefers-reduced-motion: no-preference) {
-  .about-page #approach .page-steps .contact-panel::before { transition: opacity 350ms ease; }
-}
-.about-page .page-steps .how-number { margin-inline: auto; background: #d9ff64; color: #05052e; }
 .about-page .about-purpose { align-items: center; }
 .about-page .purpose-accent { display: block; color: #d9ff64; }
 .about-page .about-purpose img { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; object-position: center 28%; border-radius: 18px; }
@@ -127,26 +112,6 @@
 }
 .about-page #purpose > .about-wrap { position: relative; z-index: 1; }
 
-@media (prefers-reduced-motion: no-preference) {
-  .about-page #approach .page-steps .contact-panel {
-    transition: transform 450ms ease, border-color 450ms ease, box-shadow 450ms ease;
-  }
-  .about-page #approach .page-steps.is-playing .how-number {
-    background: #233c86;
-    color: #fff;
-    transition: background-color 300ms ease, color 300ms ease, transform 450ms ease;
-  }
-  .about-page #approach .page-steps .is-active {
-    transform: translateY(-5px);
-    border-color: #d9ff64;
-    box-shadow: 0 8px 24px #05052e99;
-  }
-  .about-page #approach .page-steps .is-active .how-number {
-    background: #d9ff64;
-    color: #05052e;
-    transform: scale(1.1);
-  }
-}
 
 .about-page #why .about-lesson .lesson-label-cvs { text-transform: none; }
 @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
@@ -160,14 +125,6 @@
   padding-block: calc(clamp(54px, 8vw, 116px) + clamp(36px, 5.2vw, 75px));
 }
 .about-page #approach-title > em { font-size: 1.2em; }
-.about-page #approach .page-steps { text-align: center; }
-.about-page #approach .page-steps p:not(.contact-kicker) { margin-inline: auto; font-size: .875rem; line-height: 1.4; }
-@media (min-width: 1050px) {
-  .about-page #approach .page-steps h3 {
-    font-size: clamp(1rem, 1.5vw, 1.25rem);
-    white-space: nowrap;
-  }
-}
 
 .about-page #why .about-lesson { padding-left: 20px; padding-bottom: 20px; }
 .about-page .interviews-break { display: none; }
@@ -206,7 +163,7 @@
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: rgb(5 5 46 / 42%);
+  background: rgb(5 5 46 / 70%);
   opacity: 0;
   pointer-events: none;
 }
